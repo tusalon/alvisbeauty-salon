@@ -1,0 +1,22 @@
+{
+  "name": "AlvisBeauty Salón",
+  "short_name": "AlvisBeauty",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/alvisbeauty-salon/",
+  "scope": "/alvisbeauty-salon/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/alvisbeauty-salon/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/alvisbeauty-salon/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
